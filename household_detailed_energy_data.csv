@@ -1,0 +1,121 @@
+Date,Time,Room_Name,Equipment,Power_Consumed (kWh),Temperature (°C),Status,Duration (hrs)
+2025-01-01,9:00,Living Room,Television,0.53,26.9,Normal,1
+2025-01-01,9:00,Bedroom,Refrigerator,1.01,29.0,Normal,2
+2025-01-01,9:00,Kitchen,Air Conditioner,1.96,31.0,Normal,1
+2025-01-01,9:00,Hall,Refrigerator,1.43,34.4,Normal,2
+2025-01-01,9:00,Balcony,Television,0.75,32.7,Normal,2
+2025-01-01,10:00,Living Room,Refrigerator,1.24,26.6,Normal,1
+2025-01-01,10:00,Bedroom,Washing Machine,0.57,28.0,Normal,2
+2025-01-01,10:00,Kitchen,Refrigerator,1.36,33.3,Normal,2
+2025-01-01,10:00,Hall,Refrigerator,1.43,32.3,Normal,1
+2025-01-01,10:00,Balcony,Washing Machine,0.89,35.5,Normal,1
+2025-01-01,11:00,Living Room,Air Conditioner,2.0,30.1,Normal,1
+2025-01-01,11:00,Bedroom,Refrigerator,1.32,29.3,Normal,2
+2025-01-01,11:00,Kitchen,Washing Machine,0.88,31.1,Normal,1
+2025-01-01,11:00,Hall,Washing Machine,0.94,30.0,Normal,1
+2025-01-01,11:00,Balcony,Lights & Fans,0.47,33.1,Normal,2
+2025-01-01,12:00,Living Room,Washing Machine,0.92,30.0,Abnormal,2
+2025-01-01,12:00,Bedroom,Refrigerator,1.36,30.5,Normal,1
+2025-01-01,12:00,Kitchen,Refrigerator,0.9,29.0,Normal,1
+2025-01-01,12:00,Hall,Television,0.66,32.5,Normal,1
+2025-01-01,12:00,Balcony,Air Conditioner,2.78,29.2,Normal,1
+2025-01-01,13:00,Living Room,Air Conditioner,2.0,31.8,Normal,2
+2025-01-01,13:00,Bedroom,Washing Machine,0.67,34.8,Normal,1
+2025-01-01,13:00,Kitchen,Washing Machine,0.73,27.4,Normal,1
+2025-01-01,13:00,Hall,Television,0.77,34.0,Normal,2
+2025-01-01,13:00,Balcony,Television,0.55,31.6,Abnormal,1
+2025-01-01,14:00,Living Room,Lights & Fans,0.77,28.7,Normal,1
+2025-01-01,14:00,Bedroom,Washing Machine,0.85,31.2,Normal,2
+2025-01-01,14:00,Kitchen,Washing Machine,0.96,32.5,Normal,2
+2025-01-01,14:00,Hall,Television,0.59,29.4,Normal,1
+2025-01-01,14:00,Balcony,Lights & Fans,0.76,31.9,Normal,2
+2025-01-01,15:00,Living Room,Lights & Fans,0.96,34.2,Normal,1
+2025-01-01,15:00,Bedroom,Refrigerator,1.45,30.0,Normal,1
+2025-01-01,15:00,Kitchen,Refrigerator,1.49,29.0,Normal,1
+2025-01-01,15:00,Hall,Television,0.72,30.7,Normal,2
+2025-01-01,15:00,Balcony,Washing Machine,0.8,31.1,Normal,2
+2025-01-01,16:00,Living Room,Washing Machine,0.7,33.2,Normal,1
+2025-01-01,16:00,Bedroom,Air Conditioner,3.11,30.7,Normal,2
+2025-01-01,16:00,Kitchen,Lights & Fans,0.4,30.1,Normal,2
+2025-01-01,16:00,Hall,Lights & Fans,0.72,29.0,Normal,2
+2025-01-01,16:00,Balcony,Refrigerator,1.44,27.7,Normal,2
+2025-01-02,9:00,Living Room,Lights & Fans,0.84,28.4,Normal,2
+2025-01-02,9:00,Bedroom,Washing Machine,0.73,28.4,Normal,1
+2025-01-02,9:00,Kitchen,Washing Machine,0.57,30.5,Normal,2
+2025-01-02,9:00,Hall,Washing Machine,0.59,28.0,Normal,1
+2025-01-02,9:00,Balcony,Refrigerator,1.44,25.6,Normal,1
+2025-01-02,10:00,Living Room,Washing Machine,0.68,30.9,Normal,1
+2025-01-02,10:00,Bedroom,Television,0.31,34.7,Abnormal,2
+2025-01-02,10:00,Kitchen,Washing Machine,0.83,33.3,Normal,2
+2025-01-02,10:00,Hall,Washing Machine,0.54,30.5,Normal,2
+2025-01-02,10:00,Balcony,Air Conditioner,3.49,28.8,Normal,1
+2025-01-02,11:00,Living Room,Lights & Fans,0.44,36.1,Normal,2
+2025-01-02,11:00,Bedroom,Refrigerator,1.32,31.1,Normal,1
+2025-01-02,11:00,Kitchen,Washing Machine,0.6,31.4,Normal,2
+2025-01-02,11:00,Hall,Refrigerator,0.93,30.7,Normal,1
+2025-01-02,11:00,Balcony,Television,0.58,30.9,Normal,1
+2025-01-02,12:00,Living Room,Lights & Fans,0.44,29.9,Normal,2
+2025-01-02,12:00,Bedroom,Television,0.56,30.5,Normal,2
+2025-01-02,12:00,Kitchen,Washing Machine,0.72,34.0,Normal,2
+2025-01-02,12:00,Hall,Refrigerator,0.91,33.5,Normal,2
+2025-01-02,12:00,Balcony,Washing Machine,0.59,26.9,Normal,2
+2025-01-02,13:00,Living Room,Television,0.62,28.2,Normal,1
+2025-01-02,13:00,Bedroom,Refrigerator,1.09,29.4,Normal,2
+2025-01-02,13:00,Kitchen,Air Conditioner,1.55,32.9,Normal,1
+2025-01-02,13:00,Hall,Washing Machine,0.61,33.5,Normal,2
+2025-01-02,13:00,Balcony,Washing Machine,0.51,32.4,Normal,2
+2025-01-02,14:00,Living Room,Refrigerator,0.87,28.7,Normal,2
+2025-01-02,14:00,Bedroom,Television,0.63,30.0,Normal,2
+2025-01-02,14:00,Kitchen,Lights & Fans,0.54,32.0,Normal,1
+2025-01-02,14:00,Hall,Lights & Fans,0.83,30.5,Normal,2
+2025-01-02,14:00,Balcony,Washing Machine,0.93,30.3,Normal,2
+2025-01-02,15:00,Living Room,Washing Machine,0.83,30.3,Normal,2
+2025-01-02,15:00,Bedroom,Lights & Fans,0.52,33.3,Abnormal,1
+2025-01-02,15:00,Kitchen,Television,0.31,32.2,Normal,1
+2025-01-02,15:00,Hall,Washing Machine,0.54,30.4,Normal,1
+2025-01-02,15:00,Balcony,Refrigerator,1.09,31.7,Normal,2
+2025-01-02,16:00,Living Room,Television,0.75,28.5,Normal,2
+2025-01-02,16:00,Bedroom,Lights & Fans,0.56,30.0,Normal,2
+2025-01-02,16:00,Kitchen,Refrigerator,1.07,33.1,Normal,1
+2025-01-02,16:00,Hall,Washing Machine,0.81,27.9,Normal,1
+2025-01-02,16:00,Balcony,Refrigerator,1.09,32.2,Normal,2
+2025-01-03,9:00,Living Room,Lights & Fans,0.58,26.8,Normal,1
+2025-01-03,9:00,Bedroom,Television,0.77,34.4,Normal,1
+2025-01-03,9:00,Kitchen,Television,0.73,29.9,Abnormal,2
+2025-01-03,9:00,Hall,Washing Machine,0.74,31.8,Normal,2
+2025-01-03,9:00,Balcony,Washing Machine,0.71,31.2,Normal,1
+2025-01-03,10:00,Living Room,Air Conditioner,1.54,31.3,Normal,1
+2025-01-03,10:00,Bedroom,Refrigerator,1.24,31.6,Normal,1
+2025-01-03,10:00,Kitchen,Air Conditioner,2.02,27.6,Abnormal,1
+2025-01-03,10:00,Hall,Washing Machine,0.99,31.3,Normal,1
+2025-01-03,10:00,Balcony,Washing Machine,0.76,30.6,Normal,1
+2025-01-03,11:00,Living Room,Air Conditioner,1.54,29.9,Normal,2
+2025-01-03,11:00,Bedroom,Washing Machine,0.96,29.4,Normal,2
+2025-01-03,11:00,Kitchen,Air Conditioner,2.05,31.4,Normal,2
+2025-01-03,11:00,Hall,Washing Machine,0.78,29.0,Normal,2
+2025-01-03,11:00,Balcony,Air Conditioner,1.91,33.1,Normal,1
+2025-01-03,12:00,Living Room,Lights & Fans,0.41,31.9,Normal,2
+2025-01-03,12:00,Bedroom,Television,0.6,31.5,Abnormal,2
+2025-01-03,12:00,Kitchen,Air Conditioner,2.83,33.0,Normal,1
+2025-01-03,12:00,Hall,Refrigerator,1.16,27.3,Abnormal,2
+2025-01-03,12:00,Balcony,Air Conditioner,1.59,28.4,Normal,1
+2025-01-03,13:00,Living Room,Refrigerator,0.86,32.0,Normal,1
+2025-01-03,13:00,Bedroom,Television,0.6,29.5,Normal,2
+2025-01-03,13:00,Kitchen,Washing Machine,0.64,29.8,Normal,2
+2025-01-03,13:00,Hall,Refrigerator,1.05,28.2,Normal,2
+2025-01-03,13:00,Balcony,Washing Machine,0.78,29.0,Abnormal,2
+2025-01-03,14:00,Living Room,Lights & Fans,0.69,33.1,Normal,2
+2025-01-03,14:00,Bedroom,Television,0.67,32.0,Normal,1
+2025-01-03,14:00,Kitchen,Television,0.41,31.4,Abnormal,1
+2025-01-03,14:00,Hall,Refrigerator,1.15,29.8,Normal,1
+2025-01-03,14:00,Balcony,Air Conditioner,2.69,31.2,Normal,1
+2025-01-03,15:00,Living Room,Refrigerator,0.87,33.3,Normal,1
+2025-01-03,15:00,Bedroom,Refrigerator,0.85,29.6,Normal,1
+2025-01-03,15:00,Kitchen,Refrigerator,1.28,30.9,Normal,2
+2025-01-03,15:00,Hall,Lights & Fans,0.66,34.5,Normal,2
+2025-01-03,15:00,Balcony,Refrigerator,1.36,32.4,Abnormal,1
+2025-01-03,16:00,Living Room,Washing Machine,0.85,29.9,Normal,1
+2025-01-03,16:00,Bedroom,Refrigerator,1.05,32.2,Normal,1
+2025-01-03,16:00,Kitchen,Television,0.35,27.9,Normal,2
+2025-01-03,16:00,Hall,Washing Machine,0.59,30.9,Normal,1
+2025-01-03,16:00,Balcony,Air Conditioner,2.58,32.2,Normal,2
